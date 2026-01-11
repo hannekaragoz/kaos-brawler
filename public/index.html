@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>Kaos Brawler</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- SOL ÜST HUD -->
+  <div id="hud-left" class="hud">
+    <div id="hud-me">Bağlanıyor…</div>
+    <div id="hud-time">⏱ 0:00</div>
+    <pre id="hud-board"></pre>
+  </div>
+
+  <!-- SAĞ ÜST HUD -->
+  <div id="hud-right" class="hud">
+    <div id="hud-round"></div>
+    <div id="hud-toast"></div>
+    <pre id="hud-feed"></pre>
+
+    <!-- ✅ LAV UYARI -->
+    <div id="hud-lava" class="hud-alert" style="display:none;">🔥 LAVDASIN! ÇIK!</div>
+
+    <!-- ✅ COMBO (Trouble Double vs) -->
+    <div id="hud-combo" class="hud-combo" style="display:none;"></div>
+  </div>
+
+  <!-- OYUN -->
+  <div id="screen-flash"></div>
+  <div id="game-root"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/game.js"></script>
+</body>
+</html>
